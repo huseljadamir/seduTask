@@ -1,0 +1,6 @@
+@seduTask_HostAddress = http://localhost:5064
+
+GET {{seduTask_HostAddress}}/api/users?pageNumber=1&pageSize=10
+Accept: application/json
+
+###
